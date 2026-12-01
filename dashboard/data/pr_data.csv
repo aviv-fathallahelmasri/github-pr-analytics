@@ -1,13 +1,24 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
+1448,[AUTOMATED]: Contracts generated/updated from Avo schema,open,2026-11-30 17:00:38+00:00,2026-11-30 17:00:39+00:00,,,aviv-dataops-github-app[bot],[],False,0,,False
+1447,[AAP-2121] ci: downsize executors xlarge -> large,open,2026-11-30 15:08:12+00:00,2026-11-30 16:10:53+00:00,,,aviv-kevinalvaro,[],False,0,,False
+1446,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-11-30 13:22:40+00:00,2026-11-30 13:44:01+00:00,2026-11-30 13:43:58+00:00,2026-11-30 13:43:58+00:00,aviv-dataops-github-app[bot],[],True,0,0.355,False
+1445,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch AjKE-M2U_-fnBlOIHKFuY,closed,2026-11-30 12:35:28+00:00,2026-11-30 12:53:02+00:00,2026-11-30 12:52:57+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1444,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch AjKE-M2U_-fnBlOIHKFuY,closed,2026-11-30 11:25:25+00:00,2026-11-30 12:34:40+00:00,2026-11-30 12:32:34+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1443,ISEEK-1309: Promote seeker_savedsearch_criteria_be_v2 to PRODUCTION,open,2026-11-30 10:26:34+00:00,2026-11-30 16:11:17+00:00,,,aviv-alikazemi,[],False,0,,False
+1442,fix(HODC): rename unique GOK tables to RAW_UNIQUE_GOK_FR_V1 / RAW_UNIQUE_GOK_DE_V1,closed,2026-11-30 10:23:19+00:00,2026-11-30 14:55:25+00:00,2026-11-30 14:55:22+00:00,2026-11-30 14:55:22+00:00,florianhyseni-aviv,[],True,0,4.534166666666667,False
+1441,fix(HODC): add country suffix to unique GOK tables,closed,2026-11-30 09:33:11+00:00,2026-11-30 09:42:43+00:00,2026-11-30 09:42:40+00:00,,florianhyseni-aviv,[],False,0,,False
+1440,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-11-30 08:41:49+00:00,2026-11-30 08:55:45+00:00,2026-11-30 08:55:43+00:00,2026-11-30 08:55:42+00:00,aviv-dataops-github-app[bot],[],True,0,0.2313888888888889,False
+1439,ci: move Docker jobs to Gen 2 Arm (arm.xlarge),closed,2026-11-30 08:38:10+00:00,2026-11-30 15:39:32+00:00,2026-11-30 15:39:31+00:00,,aviv-kevinalvaro,[],False,0,,False
+1438,[ICC-4512] Add UDS ids to Snowflake contracts,open,2026-11-30 08:35:42+00:00,2026-11-30 16:33:58+00:00,,,karina-kolenchuk-aviv,[],False,0,,False
 1437,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-29 19:38:40+00:00,2026-11-29 19:45:22+00:00,2026-11-29 19:45:16+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1436,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 17:58:39+00:00,2026-11-29 19:35:58+00:00,2026-11-29 19:35:53+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1435,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 17:43:27+00:00,2026-11-27 17:57:02+00:00,2026-11-27 17:56:58+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1434,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 16:59:35+00:00,2026-11-27 17:42:03+00:00,2026-11-27 17:41:57+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1433,feat: add landcover and macro-neighborhood types to codesets,open,2026-11-27 15:50:38+00:00,2026-11-27 16:27:03+00:00,,,damiendecelle,['data-contract'],False,1,,True
+1433,feat: add landcover and macro-neighborhood types to codesets,open,2026-11-27 15:50:38+00:00,2026-11-30 13:23:27+00:00,,,damiendecelle,['data-contract'],False,2,,True
 1432,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 15:40:23+00:00,2026-11-27 16:52:44+00:00,2026-11-27 16:52:38+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1431,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch AjKE-M2U_-fnBlOIHKFuY,closed,2026-11-27 14:28:48+00:00,2026-11-27 15:39:31+00:00,2026-11-27 15:39:22+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1430,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 14:23:33+00:00,2026-11-27 14:26:39+00:00,2026-11-27 14:26:29+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1429,rename caas tables,open,2026-11-27 14:00:49+00:00,2026-11-27 16:17:14+00:00,,,li-rachiddiane,['data-contract'],False,0,,True
+1429,rename caas tables,closed,2026-11-27 14:00:49+00:00,2026-11-30 09:34:40+00:00,2026-11-30 09:34:38+00:00,2026-11-30 09:34:38+00:00,li-rachiddiane,['data-contract'],True,0,67.56361111111111,True
 1428,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch AjKE-M2U_-fnBlOIHKFuY,closed,2026-11-27 12:04:58+00:00,2026-11-27 14:19:24+00:00,2026-11-27 14:19:18+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1427,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-11-27 09:33:10+00:00,2026-11-27 11:32:51+00:00,2026-11-27 11:32:49+00:00,2026-11-27 11:32:49+00:00,aviv-dataops-github-app[bot],[],True,0,1.9941666666666666,False
 1426,feat(IWTIC): add CONTRACT_LIMIT inactive reason to listings_de_v1 (ICC-4498),closed,2026-11-26 17:08:27+00:00,2026-11-27 15:05:51+00:00,2026-11-27 15:05:48+00:00,2026-11-27 15:05:48+00:00,abarbolin-aviv,[],True,0,21.955833333333334,False
