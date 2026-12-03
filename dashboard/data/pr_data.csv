@@ -1,7 +1,26 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
-1454,chore: GSSP-199 Add aviv_geo_id for data ingestion into OpenSearch,open,2026-12-02 12:36:00+00:00,2026-12-02 12:36:03+00:00,,,clara-andrei-aviv,[],False,0,,False
-1453,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,open,2026-12-02 12:11:04+00:00,2026-12-02 12:11:04+00:00,,,aviv-dataops-github-app[bot],[],False,0,,False
-1452,DATAPLT-964: Python SDK audit lists skipped packages and fails on a skipped public one,open,2026-12-02 07:54:05+00:00,2026-12-02 11:43:12+00:00,,,tudorpopica,[],False,4,,False
+1473,Feat/add de ppb data flamingo,open,2026-12-03 16:10:57+00:00,2026-12-03 16:10:58+00:00,,,mbulacu,[],False,0,,False
+1472,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,open,2026-12-03 15:41:38+00:00,2026-12-03 15:41:38+00:00,,,aviv-dataops-github-app[bot],[],False,0,,False
+1471,Feat/clsa day history,open,2026-12-03 15:11:34+00:00,2026-12-03 15:11:36+00:00,,,aviv-TonmoyHashmi,[],False,0,,False
+1470,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 15:06:21+00:00,2026-12-03 15:40:54+00:00,2026-12-03 15:40:50+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1469,Feat/add primary key price contract ,closed,2026-12-03 15:00:30+00:00,2026-12-03 16:24:30+00:00,2026-12-03 16:24:28+00:00,2026-12-03 16:24:28+00:00,mklimina,[],True,0,1.3994444444444445,False
+1468,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 14:40:14+00:00,2026-12-03 15:04:41+00:00,2026-12-03 15:04:35+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1467,[DSGPAC-548] feat: declare PK and recency field on MKKN price contract,closed,2026-12-03 14:11:04+00:00,2026-12-03 14:24:22+00:00,2026-12-03 14:24:22+00:00,,florianhyseni-aviv,[],False,0,,False
+1466,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 13:45:19+00:00,2026-12-03 14:38:59+00:00,2026-12-03 14:38:53+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1465,feat(HODC): deploy RAW_UNIQUE_GOK_FR_V1 / RAW_UNIQUE_GOK_DE_V1 to live,open,2026-12-03 13:24:16+00:00,2026-12-03 15:03:03+00:00,,,florianhyseni-aviv,[],False,0,,False
+1464,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 12:58:18+00:00,2026-12-03 13:39:16+00:00,2026-12-03 13:39:11+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1463,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 11:02:21+00:00,2026-12-03 12:57:23+00:00,2026-12-03 12:57:17+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1462,DATAPLT-1004: report PII level and primary key changes in the contract change detector,open,2026-12-03 09:51:09+00:00,2026-12-03 09:51:14+00:00,,,tudorpopica,[],False,0,,False
+1461,DATAPLT-1008: SDKs warn about (default) or reject keys the contract does not declare,open,2026-12-03 09:47:39+00:00,2026-12-03 09:47:43+00:00,,,tudorpopica,[],False,0,,False
+1460,DATAPLT-632: make the pre-publish SDK canaries block the dev publish,open,2026-12-03 09:37:57+00:00,2026-12-03 09:38:03+00:00,,,tudorpopica,[],False,0,,False
+1459,feat(SLDE): move contract for lead_injected event from development to production,closed,2026-12-03 09:21:41+00:00,2026-12-03 09:31:57+00:00,2026-12-03 09:31:54+00:00,2026-12-03 09:31:54+00:00,aviv-zvolok,[],True,0,0.17027777777777778,False
+1458,feat: esfu tracked properties live producer role,closed,2026-12-02 16:30:56+00:00,2026-12-03 15:30:02+00:00,2026-12-03 15:30:00+00:00,2026-12-03 15:30:00+00:00,cimourdain,[],True,2,22.984444444444446,False
+1457,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,closed,2026-12-02 15:42:42+00:00,2026-12-02 19:11:50+00:00,2026-12-02 19:11:44+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1456,feat(SLDE): add lead_called_ma_fr_v1 contract,open,2026-12-02 15:01:19+00:00,2026-12-02 16:20:11+00:00,,,aviv-zvolok,[],False,0,,False
+1455,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,closed,2026-12-02 14:30:28+00:00,2026-12-02 15:40:35+00:00,2026-12-02 15:40:29+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1454,chore: GSSP-199 Add aviv_geo_id for data ingestion into OpenSearch,closed,2026-12-02 12:36:00+00:00,2026-12-03 14:10:42+00:00,2026-12-03 13:12:13+00:00,2026-12-03 13:12:13+00:00,clara-andrei-aviv,['data-contract'],True,9,24.60361111111111,True
+1453,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,closed,2026-12-02 12:11:04+00:00,2026-12-02 14:28:36+00:00,2026-12-02 14:28:30+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1452,DATAPLT-964: Python SDK audit lists skipped packages and fails on any skip,closed,2026-12-02 07:54:05+00:00,2026-12-03 15:53:13+00:00,2026-12-03 15:53:11+00:00,2026-12-03 15:53:11+00:00,tudorpopica,[],True,10,31.985,False
 1451,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-01 12:05:16+00:00,2026-12-01 12:10:17+00:00,2026-12-01 12:10:15+00:00,2026-12-01 12:10:15+00:00,aviv-dataops-github-app[bot],[],True,0,0.08305555555555555,False
 1450,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch EX9vPlOPuTDYIZPkSlv9f,closed,2026-12-01 12:01:22+00:00,2026-12-01 12:05:32+00:00,2026-12-01 12:05:25+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1449,feat: [GSLM-918] holiday rent weekly prices,closed,2026-12-01 11:28:56+00:00,2026-12-01 13:39:30+00:00,2026-12-01 13:39:27+00:00,2026-12-01 13:39:27+00:00,aviv-krzysztofsiekierzynski,[],True,0,2.1752777777777776,False
@@ -124,7 +143,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1331,[DATAPLT-967] feat: add troubleshooting for refreshing the firehose,closed,2026-11-09 17:56:36+00:00,2026-11-10 14:07:53+00:00,2026-11-10 14:07:51+00:00,2026-11-10 14:07:51+00:00,aviv-jonyroy,[],True,4,20.1875,False
 1330,feat(GRS-527): data-platform-sdk(ts) - add avo inspector,closed,2026-11-09 17:00:58+00:00,2026-11-12 15:22:05+00:00,2026-11-12 15:22:03+00:00,2026-11-12 15:22:03+00:00,gsl-adamtiamiou,[],True,5,70.35138888888889,False
 1329,feat: grp-485 new tracked properties contract,closed,2026-11-09 16:20:26+00:00,2026-11-27 09:29:00+00:00,2026-11-27 09:23:02+00:00,2026-11-27 09:23:02+00:00,cimourdain,['data-contract'],True,56,425.04333333333335,True
-1328,DATAPLT-932: lower postal_code and city to Regular in FSBO draft listings FR,open,2026-11-09 16:01:54+00:00,2026-11-26 14:18:18+00:00,,,tudorpopica,['data-contract'],False,22,,True
+1328,DATAPLT-932: lower postal_code and city to Regular in FSBO draft listings FR,open,2026-11-09 16:01:54+00:00,2026-12-03 09:20:55+00:00,,,tudorpopica,['data-contract'],False,22,,True
 1327,feat(FSBO): make phone_validated optional on draft_private_listing_fr_v1,closed,2026-11-09 15:18:18+00:00,2026-11-09 15:56:14+00:00,2026-11-09 15:56:13+00:00,2026-11-09 15:56:12+00:00,li-sergekuranda,[],True,0,0.6316666666666667,False
 1326,feat: [GSLM-889] added houseprice and landprice,closed,2026-11-09 14:56:51+00:00,2026-11-25 13:21:06+00:00,2026-11-25 13:21:03+00:00,2026-11-25 13:21:03+00:00,aviv-krzysztofsiekierzynski,[],True,4,382.4033333333333,False
 1325,AUTH-5318 impersonation,closed,2026-11-09 14:40:29+00:00,2026-11-11 12:22:26+00:00,2026-11-11 12:22:24+00:00,2026-11-11 12:22:24+00:00,goculum,[],True,13,45.69861111111111,False
@@ -197,13 +216,13 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1258,DATAPLT-933: fail validation when a Snowflake contract has no PrimaryKey or RecencyField,closed,2026-10-28 11:55:35+00:00,2026-11-05 13:37:27+00:00,2026-11-05 13:37:24+00:00,2026-11-05 13:37:24+00:00,tudorpopica,[],True,0,193.69694444444445,False
 1257,DATAPLT-932: add primary key and recency field to IWTIC listings DE contracts,closed,2026-10-28 11:46:21+00:00,2026-11-02 23:19:19+00:00,2026-11-02 23:19:17+00:00,2026-11-02 23:19:17+00:00,tudorpopica,[],True,0,131.54888888888888,False
 1256,DATAPLT-932: add primary key and recency field to AVIS agency visibility v2 contracts,closed,2026-10-28 11:46:13+00:00,2026-11-02 23:10:45+00:00,2026-11-02 23:10:43+00:00,2026-11-02 23:10:43+00:00,tudorpopica,[],True,2,131.40833333333333,False
-1255,DATAPLT-932: add primary key and recency field to AVIS agency visibility v1 and CLSA classifieds_daily contracts,open,2026-10-28 11:46:04+00:00,2026-11-23 11:27:26+00:00,,,tudorpopica,[],False,24,,False
+1255,DATAPLT-932: add primary key and recency field to AVIS agency visibility v1 and CLSA classifieds_daily contracts,open,2026-10-28 11:46:04+00:00,2026-12-03 09:20:51+00:00,,,tudorpopica,[],False,24,,False
 1254,DATAPLT-932: add primary key and recency field to CLMG classifieds management BE contracts,closed,2026-10-28 11:45:56+00:00,2026-10-29 11:09:18+00:00,2026-10-29 11:09:15+00:00,2026-10-29 11:09:15+00:00,tudorpopica,[],True,0,23.38861111111111,False
-1253,DATAPLT-932: add primary key and recency field to CLTR call tracking DE contracts,open,2026-10-28 11:45:48+00:00,2026-11-18 23:02:08+00:00,,,tudorpopica,[],False,15,,False
+1253,DATAPLT-932: add primary key and recency field to CLTR call tracking DE contracts,open,2026-10-28 11:45:48+00:00,2026-12-03 09:20:49+00:00,,,tudorpopica,[],False,15,,False
 1252,DATAPLT-932: add primary key and recency field to CLTR call tracking FR contracts,closed,2026-10-28 11:45:40+00:00,2026-11-05 14:43:20+00:00,2026-11-05 14:43:18+00:00,2026-11-05 14:43:18+00:00,tudorpopica,[],True,20,194.96055555555554,False
 1251,DATAPLT-932: add primary key and recency field to MKKN indice contracts,closed,2026-10-28 11:45:31+00:00,2026-10-29 13:50:41+00:00,2026-10-29 13:50:41+00:00,,tudorpopica,[],False,2,,False
-1250,DATAPLT-932: add primary key and recency field to DASE search autocomplete contracts,open,2026-10-28 11:45:23+00:00,2026-11-16 12:03:31+00:00,,,tudorpopica,[],False,9,,False
-1249,DATAPLT-932: add primary key and recency field to GEOR autocomplete feedback contracts,open,2026-10-28 11:45:15+00:00,2026-11-16 12:03:30+00:00,,,tudorpopica,[],False,15,,False
+1250,DATAPLT-932: add primary key and recency field to DASE search autocomplete contracts,open,2026-10-28 11:45:23+00:00,2026-12-03 09:20:46+00:00,,,tudorpopica,[],False,9,,False
+1249,DATAPLT-932: add primary key and recency field to GEOR autocomplete feedback contracts,open,2026-10-28 11:45:15+00:00,2026-12-03 09:20:42+00:00,,,tudorpopica,[],False,15,,False
 1248,DATAPLT-932: add primary key and recency field to CLSO sort order and quality score contracts,closed,2026-10-28 11:45:06+00:00,2026-11-02 13:18:57+00:00,2026-11-02 13:18:55+00:00,2026-11-02 13:18:55+00:00,tudorpopica,[],True,2,121.56361111111111,False
 1247,DATAPLT-932: add primary key and recency field to CLSA classifieds analytics v3 contracts,closed,2026-10-28 11:44:58+00:00,2026-10-29 17:18:03+00:00,2026-10-29 17:17:59+00:00,2026-10-29 17:17:59+00:00,tudorpopica,[],True,0,29.55027777777778,False
 1246,DATAPLT-932: add primary key and recency field to ICVM visibility statistics contracts,closed,2026-10-28 11:44:49+00:00,2026-11-05 14:26:32+00:00,2026-11-05 14:26:30+00:00,2026-11-05 14:26:30+00:00,tudorpopica,[],True,14,194.69472222222223,False
@@ -213,8 +232,8 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1242,test: schema change on a running dev stream (optional field + new column),closed,2026-10-28 11:32:46+00:00,2026-10-28 13:52:44+00:00,2026-10-28 13:52:41+00:00,2026-10-28 13:52:41+00:00,tudorpopica,[],True,0,2.3319444444444444,False
 1241,feat: [GSTREAMS-895] Switch to production phase,closed,2026-10-28 11:27:45+00:00,2026-10-29 12:07:19+00:00,2026-10-29 12:07:17+00:00,2026-10-29 12:07:17+00:00,iwt-tknezevic,[],True,1,24.65888888888889,False
 1240,feat: add PII tags to geo place,closed,2026-10-27 22:39:25+00:00,2026-11-24 18:02:48+00:00,2026-11-24 18:02:48+00:00,,aviv-fredericorodrigues,[],False,5,,False
-1239,feat: add PII tags to quality scores,open,2026-10-27 22:26:17+00:00,2026-11-26 16:11:44+00:00,,,aviv-fredericorodrigues,[],False,11,,False
-1238,feat: add PII tags to CLSA,open,2026-10-27 22:12:19+00:00,2026-11-17 13:41:31+00:00,,,aviv-fredericorodrigues,[],False,15,,False
+1239,feat: add PII tags to quality scores,open,2026-10-27 22:26:17+00:00,2026-12-03 09:21:00+00:00,,,aviv-fredericorodrigues,[],False,11,,False
+1238,feat: add PII tags to CLSA,open,2026-10-27 22:12:19+00:00,2026-12-03 09:20:58+00:00,,,aviv-fredericorodrigues,[],False,15,,False
 1237,chore: update schufa funnel incident channels to growth-streams alerting,closed,2026-10-27 16:26:30+00:00,2026-10-28 08:58:54+00:00,2026-10-28 08:58:53+00:00,2026-10-28 08:58:53+00:00,aviv-dumitrupostolachi,[],True,0,16.539722222222224,False
 1236,feat(CLTR): add call_tracking call_be_v1 and text_message_be_v1 contracts (DISCOVERY),closed,2026-10-27 15:09:36+00:00,2026-11-23 10:28:04+00:00,2026-11-23 10:28:02+00:00,2026-11-23 10:28:02+00:00,iwb-jonathanpyncket,['data-contract'],True,12,643.3072222222222,True
 1235,DATAPLT-936: route the GEOR autocomplete contract alerts to the geo alerting channels,closed,2026-10-27 13:43:30+00:00,2026-10-27 15:39:32+00:00,2026-10-27 15:39:29+00:00,2026-10-27 15:39:29+00:00,tudorpopica,[],True,0,1.9330555555555555,False
