@@ -1,5 +1,7 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
-1521,feat(FRDD): add content_fraud_scoring_result_de_v1 / content_fraud_scoring_result_fr_v1 contracts,open,2026-12-11 12:08:11+00:00,2026-12-11 15:04:57+00:00,,,MargoHancharenka,[],False,0,,False
+1523,Add id_rcu for agency  to past_sale contract,closed,2026-12-15 04:48:51+00:00,2026-12-15 10:00:44+00:00,2026-12-15 10:00:43+00:00,2026-12-15 10:00:43+00:00,clara-andrei-aviv,['data-contract'],True,1,5.197777777777778,True
+1522,chore(teams): point IWB Seeker to the new iwb_seeker_backend Slack group,closed,2026-12-14 12:27:18+00:00,2026-12-15 08:34:43+00:00,2026-12-15 08:34:41+00:00,2026-12-15 08:34:41+00:00,aviv-alikazemi,[],True,0,20.123055555555556,False
+1521,feat(FRDD): add content_fraud_scoring_result_de_v1 / content_fraud_scoring_result_fr_v1 contracts,open,2026-12-11 12:08:11+00:00,2026-12-14 08:28:45+00:00,,,MargoHancharenka,['data-contract'],False,4,,True
 1520,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-11 09:40:16+00:00,2026-12-11 10:39:15+00:00,2026-12-11 10:39:13+00:00,2026-12-11 10:39:13+00:00,aviv-dataops-github-app[bot],[],True,0,0.9825,False
 1519,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch zPwkp2cvso1fNnSDMtvQn,closed,2026-12-11 09:03:53+00:00,2026-12-11 09:40:25+00:00,2026-12-11 09:40:16+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1518,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch zPwkp2cvso1fNnSDMtvQn,closed,2026-12-10 16:47:43+00:00,2026-12-11 08:32:05+00:00,2026-12-11 08:32:00+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
@@ -9,7 +11,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1514,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch c0fEZmN3C2I3n2Je4IuGr,closed,2026-12-10 14:50:09+00:00,2026-12-10 14:52:24+00:00,2026-12-10 14:52:15+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1513,Promote classifieds day history FR contract to production,closed,2026-12-10 14:47:27+00:00,2026-12-10 15:33:52+00:00,2026-12-10 15:33:51+00:00,2026-12-10 15:33:51+00:00,aviv-TonmoyHashmi,[],True,0,0.7733333333333333,False
 1512,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch zPwkp2cvso1fNnSDMtvQn,closed,2026-12-10 14:41:10+00:00,2026-12-10 14:47:32+00:00,2026-12-10 14:47:24+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1511,feat: add classified pipeline schema,open,2026-12-10 14:17:13+00:00,2026-12-11 14:34:35+00:00,,,jlgouwyapizr,[],False,3,,False
+1511,feat: add classified pipeline schema,closed,2026-12-10 14:17:13+00:00,2026-12-14 12:22:51+00:00,2026-12-14 12:22:49+00:00,2026-12-14 12:22:48+00:00,jlgouwyapizr,['data-contract'],True,12,94.09305555555555,True
 1510,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch zPwkp2cvso1fNnSDMtvQn,closed,2026-12-10 14:13:13+00:00,2026-12-10 14:47:33+00:00,2026-12-10 14:28:54+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1509,PPB Contract Flamingo Transfer Phase PRODUCTION,closed,2026-12-10 08:38:25+00:00,2026-12-10 08:53:21+00:00,2026-12-10 08:53:19+00:00,2026-12-10 08:53:19+00:00,mbulacu,[],True,0,0.24833333333333332,False
 1508,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-10 08:21:32+00:00,2026-12-10 08:35:34+00:00,2026-12-10 08:35:32+00:00,2026-12-10 08:35:32+00:00,aviv-dataops-github-app[bot],[],True,0,0.23333333333333334,False
@@ -23,7 +25,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1500,DATAPLT-1007: Cover Long in the SDK reference contract,closed,2026-12-08 13:30:00+00:00,2026-12-11 08:51:04+00:00,2026-12-11 08:51:02+00:00,2026-12-11 08:51:02+00:00,tudorpopica,[],True,8,67.35055555555556,False
 1499,DATAPLT-980: Drop the deprecated PartitionLayout from 9 Snowflake-only contracts,closed,2026-12-08 13:29:58+00:00,2026-12-11 09:47:13+00:00,2026-12-11 09:47:11+00:00,2026-12-11 09:47:11+00:00,tudorpopica,[],True,0,68.28694444444444,False
 1498,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-08 13:08:44+00:00,2026-12-09 08:02:46+00:00,2026-12-09 08:02:44+00:00,2026-12-09 08:02:43+00:00,aviv-dataops-github-app[bot],[],True,0,18.899722222222223,False
-1497,IS-516: feat: add the Immoweb relevance score contract (CLRS),open,2026-12-08 10:52:52+00:00,2026-12-11 14:08:59+00:00,,,abir-chakroun,[],False,0,,False
+1497,IS-516: feat: add the Immoweb relevance score contract (CLRS),open,2026-12-08 10:52:52+00:00,2026-12-15 12:09:03+00:00,,,abir-chakroun,['data-contract'],False,11,,True
 1496,feat: FRAUD-3771 add furnished to ImplioWebhookRaw,closed,2026-12-08 10:25:41+00:00,2026-12-09 11:10:38+00:00,2026-12-09 11:10:36+00:00,2026-12-09 11:10:36+00:00,MargoHancharenka,['data-contract'],True,6,24.74861111111111,True
 1495,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-08 10:03:32+00:00,2026-12-08 11:38:08+00:00,2026-12-08 11:38:05+00:00,2026-12-08 11:38:05+00:00,aviv-dataops-github-app[bot],[],True,0,1.5758333333333334,False
 1494,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch gpBkrpdV2Ez2VgJVmLtUm,closed,2026-12-08 10:01:10+00:00,2026-12-08 12:38:35+00:00,2026-12-08 12:38:22+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
@@ -43,7 +45,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1480,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Fe6yCRjd83KIlGfbR0uPk,closed,2026-12-04 11:18:14+00:00,2026-12-04 11:20:07+00:00,2026-12-04 11:20:01+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1479,"DATAPLT-989: Build PR branches merged with the latest main, alert on a red main build",closed,2026-12-04 10:50:40+00:00,2026-12-11 08:25:13+00:00,2026-12-11 08:25:11+00:00,2026-12-11 08:25:11+00:00,tudorpopica,[],True,18,165.57527777777779,False
 1478,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,closed,2026-12-04 09:52:18+00:00,2026-12-04 11:13:12+00:00,2026-12-04 11:13:07+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1477,ISEEK-1331: Mark seeker_savedsearch_criteria_be_v1 OBSOLETED,open,2026-12-04 09:32:46+00:00,2026-12-11 15:52:59+00:00,,,aviv-alikazemi,[],False,0,,False
+1477,ISEEK-1331: Mark seeker_savedsearch_criteria_be_v1 OBSOLETED,closed,2026-12-04 09:32:46+00:00,2026-12-14 08:18:43+00:00,2026-12-14 08:18:42+00:00,2026-12-14 08:18:42+00:00,aviv-alikazemi,[],True,0,238.76555555555555,False
 1476,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch nOi0s3k4NfOAvCQnfqsFD,closed,2026-12-04 09:25:27+00:00,2026-12-04 09:34:36+00:00,2026-12-04 09:34:24+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1475,feat: GSLMC-677 go live,open,2026-12-04 09:14:49+00:00,2026-12-11 15:54:52+00:00,,,li-rachiddiane,[],False,3,,False
 1474,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-04 07:44:04+00:00,2026-12-04 09:34:10+00:00,2026-12-04 09:34:07+00:00,2026-12-04 09:34:07+00:00,aviv-dataops-github-app[bot],[],True,0,1.8341666666666667,False
@@ -255,7 +257,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1267,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Pa4oddMFymvpmu_enQ6ML,closed,2026-10-30 11:18:47+00:00,2026-10-30 11:48:22+00:00,2026-10-30 11:48:18+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1266,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch hZk-lAd278iBldIQGaFyQ,closed,2026-10-30 09:57:25+00:00,2026-11-02 11:33:03+00:00,2026-11-02 11:32:59+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1265,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Pa4oddMFymvpmu_enQ6ML,closed,2026-10-30 09:26:05+00:00,2026-10-30 10:26:30+00:00,2026-10-30 10:26:25+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1264,feat: dvf_fr_v1 dev,open,2026-10-29 13:34:48+00:00,2026-12-07 07:50:31+00:00,,,DavidLacroix,['data-contract'],False,7,,True
+1264,feat: dvf_fr_v1 dev,open,2026-10-29 13:34:48+00:00,2026-12-15 06:58:55+00:00,,,DavidLacroix,"['data-contract', 'outdated']",False,7,,True
 1263,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch fPuSFLyd1Lf0yJQuzfGQb,closed,2026-10-29 13:24:49+00:00,2026-10-29 16:43:25+00:00,2026-10-29 16:43:18+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1262,feat(HODC): add PIILevel tags to raw_parsed v0 SSOT contracts,open,2026-10-29 09:20:51+00:00,2026-11-06 09:59:06+00:00,,,florianhyseni-aviv,[],False,0,,False
 1261,feat: add geo place relation data contract,closed,2026-10-28 14:28:47+00:00,2026-11-20 06:49:12+00:00,2026-11-20 06:49:12+00:00,,Komalis,"['data-contract', 'outdated']",False,11,,True
@@ -1316,6 +1318,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 205,feat: add new SF Data contracts + Add PII levels,closed,2025-07-09 13:42:19+00:00,2025-07-11 14:31:12+00:00,2025-07-11 14:31:09+00:00,2025-07-11 14:31:09+00:00,sl-nicolasmoteley,['data-contract'],True,11,48.81388888888889,True
 204,chore: drop unused data_product annotation,closed,2025-07-08 12:40:43+00:00,2025-07-08 12:52:14+00:00,2025-07-08 12:52:12+00:00,2025-07-08 12:52:12+00:00,aviv-julienjehannet,[],True,0,0.1913888888888889,False
 203,fix: bump sdk and contracts to version 0.0.59,closed,2025-07-08 10:05:22+00:00,2025-07-08 10:08:02+00:00,2025-07-08 10:08:01+00:00,2025-07-08 10:08:01+00:00,smallcrew-bak,[],True,0,0.04416666666666667,False
+202,fix: Update ts sdk index,closed,2025-07-08 08:24:46+00:00,2025-07-08 08:28:30+00:00,2025-07-08 08:28:28+00:00,2025-07-08 08:28:28+00:00,smallcrew-bak,[],True,0,0.06166666666666667,False
 202,fix: Update ts sdk index,closed,2025-07-08 08:24:46+00:00,2025-07-08 08:28:30+00:00,2025-07-08 08:28:28+00:00,2025-07-08 08:28:28+00:00,smallcrew-bak,[],True,0,0.06166666666666667,False
 201,Feat/contract set,closed,2025-07-07 16:23:12+00:00,2025-07-21 16:19:20+00:00,2025-07-21 16:19:18+00:00,2025-07-21 16:19:18+00:00,aviv-julienjehannet,['enhancement'],True,0,335.935,False
 200,ci(github): use stale github action,closed,2025-07-07 13:13:33+00:00,2025-07-16 13:16:32+00:00,2025-07-08 13:15:17+00:00,2025-07-08 13:15:17+00:00,aviv-julienjehannet,[],True,0,24.02888888888889,False
