@@ -1,4 +1,7 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
+1526,feat(PAYM): add the Rentcard CRIF line item contract and codeset values (PAY-2513),open,2026-12-15 17:19:37+00:00,2026-12-15 17:19:37+00:00,,,aviv-ilijavidovic,[],False,0,,False
+1525,feat(ICVM): GSV-552 boostliste statistics data rework,open,2026-12-15 15:48:44+00:00,2026-12-15 16:06:02+00:00,,,aviv-mateuszkochelski,[],False,0,,False
+1524,[PAY-2477] state that Apple/Google refunds have no refund record or refund date,open,2026-12-15 12:25:34+00:00,2026-12-15 12:56:43+00:00,,,aviv-idarnigatu,[],False,0,,False
 1523,Add id_rcu for agency  to past_sale contract,closed,2026-12-15 04:48:51+00:00,2026-12-15 10:00:44+00:00,2026-12-15 10:00:43+00:00,2026-12-15 10:00:43+00:00,clara-andrei-aviv,['data-contract'],True,1,5.197777777777778,True
 1522,chore(teams): point IWB Seeker to the new iwb_seeker_backend Slack group,closed,2026-12-14 12:27:18+00:00,2026-12-15 08:34:43+00:00,2026-12-15 08:34:41+00:00,2026-12-15 08:34:41+00:00,aviv-alikazemi,[],True,0,20.123055555555556,False
 1521,feat(FRDD): add content_fraud_scoring_result_de_v1 / content_fraud_scoring_result_fr_v1 contracts,open,2026-12-11 12:08:11+00:00,2026-12-14 08:28:45+00:00,,,MargoHancharenka,['data-contract'],False,4,,True
@@ -25,7 +28,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1500,DATAPLT-1007: Cover Long in the SDK reference contract,closed,2026-12-08 13:30:00+00:00,2026-12-11 08:51:04+00:00,2026-12-11 08:51:02+00:00,2026-12-11 08:51:02+00:00,tudorpopica,[],True,8,67.35055555555556,False
 1499,DATAPLT-980: Drop the deprecated PartitionLayout from 9 Snowflake-only contracts,closed,2026-12-08 13:29:58+00:00,2026-12-11 09:47:13+00:00,2026-12-11 09:47:11+00:00,2026-12-11 09:47:11+00:00,tudorpopica,[],True,0,68.28694444444444,False
 1498,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-08 13:08:44+00:00,2026-12-09 08:02:46+00:00,2026-12-09 08:02:44+00:00,2026-12-09 08:02:43+00:00,aviv-dataops-github-app[bot],[],True,0,18.899722222222223,False
-1497,IS-516: feat: add the Immoweb relevance score contract (CLRS),open,2026-12-08 10:52:52+00:00,2026-12-15 12:09:03+00:00,,,abir-chakroun,['data-contract'],False,11,,True
+1497,IS-516: feat: add the Immoweb relevance score contract (CLSO),open,2026-12-08 10:52:52+00:00,2026-12-15 15:25:25+00:00,,,abir-chakroun,['data-contract'],False,15,,True
 1496,feat: FRAUD-3771 add furnished to ImplioWebhookRaw,closed,2026-12-08 10:25:41+00:00,2026-12-09 11:10:38+00:00,2026-12-09 11:10:36+00:00,2026-12-09 11:10:36+00:00,MargoHancharenka,['data-contract'],True,6,24.74861111111111,True
 1495,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-08 10:03:32+00:00,2026-12-08 11:38:08+00:00,2026-12-08 11:38:05+00:00,2026-12-08 11:38:05+00:00,aviv-dataops-github-app[bot],[],True,0,1.5758333333333334,False
 1494,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch gpBkrpdV2Ez2VgJVmLtUm,closed,2026-12-08 10:01:10+00:00,2026-12-08 12:38:35+00:00,2026-12-08 12:38:22+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
@@ -33,7 +36,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1492,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch gpBkrpdV2Ez2VgJVmLtUm,closed,2026-12-08 08:48:09+00:00,2026-12-08 09:59:53+00:00,2026-12-08 09:59:45+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1491,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch JQ2VvuTHRMEx4CBnf_rOo,closed,2026-12-08 08:37:58+00:00,2026-12-08 08:46:49+00:00,2026-12-08 08:46:44+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1490,"DATAPLT-959: Move the last String length limits inside Annotated, allow pydantic 2.12",closed,2026-12-07 17:00:48+00:00,2026-12-11 09:26:15+00:00,2026-12-11 09:26:13+00:00,2026-12-11 09:26:13+00:00,tudorpopica,[],True,4,88.42361111111111,False
-1489,Feat/add v2 contract price,open,2026-12-07 13:56:53+00:00,2026-12-08 15:54:39+00:00,,,mklimina,['data-contract'],False,22,,True
+1489,Feat/add v2 contract price,open,2026-12-07 13:56:53+00:00,2026-12-16 06:49:07+00:00,,,mklimina,"['data-contract', 'outdated']",False,22,,True
 1488,DATAPLT-1051: Data Platform owns the DTFN example and test contracts,closed,2026-12-07 09:19:41+00:00,2026-12-11 10:00:45+00:00,2026-12-11 10:00:44+00:00,2026-12-11 10:00:44+00:00,tudorpopica,[],True,0,96.68416666666667,False
 1487,feat(FRDD): add media_item_raw_fr_v1 / media_item_raw_de_v1 contracts,open,2026-12-04 15:41:33+00:00,2026-12-09 16:11:43+00:00,,,MargoHancharenka,['data-contract'],False,18,,True
 1486,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch zPwkp2cvso1fNnSDMtvQn,closed,2026-12-04 15:12:42+00:00,2026-12-07 16:55:00+00:00,2026-12-07 16:54:55+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
@@ -1318,7 +1321,6 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 205,feat: add new SF Data contracts + Add PII levels,closed,2025-07-09 13:42:19+00:00,2025-07-11 14:31:12+00:00,2025-07-11 14:31:09+00:00,2025-07-11 14:31:09+00:00,sl-nicolasmoteley,['data-contract'],True,11,48.81388888888889,True
 204,chore: drop unused data_product annotation,closed,2025-07-08 12:40:43+00:00,2025-07-08 12:52:14+00:00,2025-07-08 12:52:12+00:00,2025-07-08 12:52:12+00:00,aviv-julienjehannet,[],True,0,0.1913888888888889,False
 203,fix: bump sdk and contracts to version 0.0.59,closed,2025-07-08 10:05:22+00:00,2025-07-08 10:08:02+00:00,2025-07-08 10:08:01+00:00,2025-07-08 10:08:01+00:00,smallcrew-bak,[],True,0,0.04416666666666667,False
-202,fix: Update ts sdk index,closed,2025-07-08 08:24:46+00:00,2025-07-08 08:28:30+00:00,2025-07-08 08:28:28+00:00,2025-07-08 08:28:28+00:00,smallcrew-bak,[],True,0,0.06166666666666667,False
 202,fix: Update ts sdk index,closed,2025-07-08 08:24:46+00:00,2025-07-08 08:28:30+00:00,2025-07-08 08:28:28+00:00,2025-07-08 08:28:28+00:00,smallcrew-bak,[],True,0,0.06166666666666667,False
 201,Feat/contract set,closed,2025-07-07 16:23:12+00:00,2025-07-21 16:19:20+00:00,2025-07-21 16:19:18+00:00,2025-07-21 16:19:18+00:00,aviv-julienjehannet,['enhancement'],True,0,335.935,False
 200,ci(github): use stale github action,closed,2025-07-07 13:13:33+00:00,2025-07-16 13:16:32+00:00,2025-07-08 13:15:17+00:00,2025-07-08 13:15:17+00:00,aviv-julienjehannet,[],True,0,24.02888888888889,False
