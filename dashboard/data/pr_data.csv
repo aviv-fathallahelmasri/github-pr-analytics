@@ -1,13 +1,20 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
-1533,feat(ICPF): add immoweb advertising_performance_be_v1 contract (DEVELOPMENT),open,2026-12-17 13:59:54+00:00,2026-12-17 13:59:55+00:00,,,iwb-jonathanpyncket,['data-contract'],False,0,,True
-1532,feat: Notify consumer repos from CircleCI after a release (IDACT-840),open,2026-12-17 10:44:30+00:00,2026-12-17 14:26:49+00:00,,,aviv-mahasaeed,[],False,2,,False
+1540,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch rG6E5rCioi4rWItRf39a7,open,2026-12-18 14:07:28+00:00,2026-12-18 14:07:28+00:00,,,aviv-dataops-github-app[bot],[],False,0,,False
+1539,avo: contracts generated or updated from avo schema export,closed,2026-12-18 10:40:10+00:00,2026-12-18 10:49:27+00:00,2026-12-18 10:49:25+00:00,2026-12-18 10:49:25+00:00,aviv-jonyroy,[],True,0,0.15416666666666667,False
+1538,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch 5T5RWBAsrqlRjxeooCvfR,closed,2026-12-18 10:20:27+00:00,2026-12-18 10:37:07+00:00,2026-12-18 10:36:59+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1537,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch rG6E5rCioi4rWItRf39a7,closed,2026-12-18 09:40:20+00:00,2026-12-18 09:46:28+00:00,2026-12-18 09:46:21+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1536,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-18 08:53:43+00:00,2026-12-18 09:40:16+00:00,2026-12-18 09:40:14+00:00,2026-12-18 09:40:14+00:00,aviv-dataops-github-app[bot],[],True,0,0.7752777777777777,False
+1535,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch KeJtqH14VDA9Sji2QD-jt,closed,2026-12-18 08:36:31+00:00,2026-12-18 08:56:27+00:00,2026-12-18 08:56:19+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
+1534,feat(SLDE): move contracts lead_called and evaluation_status_changed to production phase,open,2026-12-18 07:54:05+00:00,2026-12-18 15:18:13+00:00,,,aviv-zvolok,[],False,0,,False
+1533,feat(ICPF): add immoweb advertising_performance_be_v1 contract (DEVELOPMENT),open,2026-12-17 13:59:54+00:00,2026-12-18 15:25:37+00:00,,,iwb-jonathanpyncket,['data-contract'],False,3,,True
+1532,feat: Notify consumer repos from CircleCI after a release (IDACT-840),open,2026-12-17 10:44:30+00:00,2026-12-18 12:48:32+00:00,,,aviv-mahasaeed,[],False,2,,False
 1531,feat: add customer_id and legacy_customer_id,closed,2026-12-17 08:16:41+00:00,2026-12-17 14:16:33+00:00,2026-12-17 14:16:30+00:00,2026-12-17 14:16:30+00:00,jlgouwyapizr,[],True,2,5.996944444444445,False
 1530,IS-516: promote the relevance score contract to production,closed,2026-12-17 08:14:23+00:00,2026-12-17 09:49:45+00:00,2026-12-17 09:49:42+00:00,2026-12-17 09:49:42+00:00,abir-chakroun,[],True,0,1.5886111111111112,False
 1529,feat: Notify consumers after tag creation,closed,2026-12-16 19:14:58+00:00,2026-12-17 09:21:33+00:00,2026-12-17 09:21:33+00:00,,aviv-mahasaeed,[],False,0,,False
 1528,[DATAPLT-1067] feat: add docs for handling breaking changes,closed,2026-12-16 14:09:50+00:00,2026-12-17 09:04:12+00:00,2026-12-17 09:04:11+00:00,2026-12-17 09:04:10+00:00,aviv-jonyroy,[],True,0,18.905555555555555,False
 1527,"feat: [DTP-702] Add classified_draft_de_v1 contract (CAF drafts, DE and AT)",open,2026-12-16 08:37:47+00:00,2026-12-16 10:43:49+00:00,,,JamesLesslar,[],False,2,,False
-1526,feat(PAYM): add the Rentcard CRIF line item contract and codeset values (PAY-2513),open,2026-12-15 17:19:37+00:00,2026-12-17 15:22:05+00:00,,,aviv-ilijavidovic,['data-contract'],False,5,,True
-1525,feat(ICVM): GSV-552 boostliste statistics data rework,open,2026-12-15 15:48:44+00:00,2026-12-17 14:36:12+00:00,,,aviv-mateuszkochelski,['data-contract'],False,32,,True
+1526,feat(PAYM): add the Rentcard CRIF line item contract and codeset values (PAY-2513),open,2026-12-15 17:19:37+00:00,2026-12-18 08:06:31+00:00,,,aviv-ilijavidovic,['data-contract'],False,5,,True
+1525,feat(ICVM): GSV-552 boostliste statistics data rework,open,2026-12-15 15:48:44+00:00,2026-12-18 13:40:49+00:00,,,aviv-mateuszkochelski,['data-contract'],False,44,,True
 1524,[PAY-2477] state that Apple/Google refunds have no refund record or refund date,open,2026-12-15 12:25:34+00:00,2026-12-17 09:47:45+00:00,,,aviv-idarnigatu,['data-contract'],False,8,,True
 1523,Add id_rcu for agency  to past_sale contract,closed,2026-12-15 04:48:51+00:00,2026-12-15 10:00:44+00:00,2026-12-15 10:00:43+00:00,2026-12-15 10:00:43+00:00,clara-andrei-aviv,['data-contract'],True,1,5.197777777777778,True
 1522,chore(teams): point IWB Seeker to the new iwb_seeker_backend Slack group,closed,2026-12-14 12:27:18+00:00,2026-12-15 08:34:43+00:00,2026-12-15 08:34:41+00:00,2026-12-15 08:34:41+00:00,aviv-alikazemi,[],True,0,20.123055555555556,False
@@ -29,7 +36,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1506,feat: data contracts for one time history load,closed,2026-12-09 14:22:53+00:00,2026-12-10 17:25:42+00:00,2026-12-10 17:25:39+00:00,2026-12-10 17:25:39+00:00,aviv-davidmartinez,[],True,20,27.04611111111111,False
 1505,feat: Promote classifieds day history FR contract to development,closed,2026-12-09 13:22:59+00:00,2026-12-09 14:28:00+00:00,2026-12-09 14:27:39+00:00,2026-12-09 14:27:39+00:00,aviv-TonmoyHashmi,[],True,0,1.0777777777777777,False
 1504,feat(SLDE): add evaluation_status_changed_ma_fr_v1 contract,closed,2026-12-09 13:07:30+00:00,2026-12-11 14:38:01+00:00,2026-12-11 14:37:59+00:00,2026-12-11 14:37:59+00:00,aviv-zvolok,['data-contract'],True,17,49.50805555555556,True
-1503,"DATAPLT-1058: batch contracts for the Flamingo churn one-time import (FR, DE)",open,2026-12-09 12:37:25+00:00,2026-12-10 14:57:32+00:00,,,tudorpopica,['data-contract'],False,1,,True
+1503,"DATAPLT-1058: batch contracts for the Flamingo churn one-time import (FR, DE)",open,2026-12-09 12:37:25+00:00,2026-12-18 13:56:03+00:00,,,tudorpopica,['data-contract'],False,7,,True
 1502,ci: right-size light jobs (small/medium executors),closed,2026-12-09 11:39:49+00:00,2026-12-11 14:49:41+00:00,2026-12-11 14:49:39+00:00,2026-12-11 14:49:39+00:00,aviv-kevinalvaro,[],True,0,51.16388888888889,False
 1501,IO-533: add Compass estimations BE v1 contract (ESFU),closed,2026-12-08 15:06:30+00:00,2026-12-11 13:00:42+00:00,2026-12-11 13:00:39+00:00,2026-12-11 13:00:39+00:00,iwb-cedricdenis,['data-contract'],True,27,69.9025,True
 1500,DATAPLT-1007: Cover Long in the SDK reference contract,closed,2026-12-08 13:30:00+00:00,2026-12-11 08:51:04+00:00,2026-12-11 08:51:02+00:00,2026-12-11 08:51:02+00:00,tudorpopica,[],True,8,67.35055555555556,False
@@ -57,7 +64,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1478,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch kDAfRs4JlA3cYPfCp6fGm,closed,2026-12-04 09:52:18+00:00,2026-12-04 11:13:12+00:00,2026-12-04 11:13:07+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1477,ISEEK-1331: Mark seeker_savedsearch_criteria_be_v1 OBSOLETED,closed,2026-12-04 09:32:46+00:00,2026-12-14 08:18:43+00:00,2026-12-14 08:18:42+00:00,2026-12-14 08:18:42+00:00,aviv-alikazemi,[],True,0,238.76555555555555,False
 1476,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch nOi0s3k4NfOAvCQnfqsFD,closed,2026-12-04 09:25:27+00:00,2026-12-04 09:34:36+00:00,2026-12-04 09:34:24+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1475,feat: GSLMC-677 go live,open,2026-12-04 09:14:49+00:00,2026-12-11 15:54:52+00:00,,,li-rachiddiane,[],False,3,,False
+1475,feat: GSLMC-677 go live,open,2026-12-04 09:14:49+00:00,2026-12-18 09:31:19+00:00,,,li-rachiddiane,[],False,3,,False
 1474,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-04 07:44:04+00:00,2026-12-04 09:34:10+00:00,2026-12-04 09:34:07+00:00,2026-12-04 09:34:07+00:00,aviv-dataops-github-app[bot],[],True,0,1.8341666666666667,False
 1473,Feat/add de ppb data flamingo,closed,2026-12-03 16:10:57+00:00,2026-12-08 09:43:27+00:00,2026-12-08 08:38:49+00:00,2026-12-08 08:38:49+00:00,mbulacu,['data-contract'],True,42,112.46444444444444,True
 1472,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch LRHcjCrrJ8jVqnna4Pcwl,closed,2026-12-03 15:41:38+00:00,2026-12-04 09:23:00+00:00,2026-12-04 09:22:29+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
@@ -99,7 +106,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1436,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 17:58:39+00:00,2026-11-29 19:35:58+00:00,2026-11-29 19:35:53+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1435,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 17:43:27+00:00,2026-11-27 17:57:02+00:00,2026-11-27 17:56:58+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1434,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 16:59:35+00:00,2026-11-27 17:42:03+00:00,2026-11-27 17:41:57+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1433,feat: add landcover and macro-neighborhood types to codesets,open,2026-11-27 15:50:38+00:00,2026-12-10 06:58:31+00:00,,,damiendecelle,"['data-contract', 'outdated']",False,3,,True
+1433,feat: add landcover and macro-neighborhood types to codesets,closed,2026-11-27 15:50:38+00:00,2026-12-18 06:49:59+00:00,2026-12-18 06:49:59+00:00,,damiendecelle,"['data-contract', 'outdated']",False,3,,True
 1432,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 15:40:23+00:00,2026-11-27 16:52:44+00:00,2026-11-27 16:52:38+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1431,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch AjKE-M2U_-fnBlOIHKFuY,closed,2026-11-27 14:28:48+00:00,2026-11-27 15:39:31+00:00,2026-11-27 15:39:22+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
 1430,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch Sm-uaeFlzKmG925SUcEXx,closed,2026-11-27 14:23:33+00:00,2026-11-27 14:26:39+00:00,2026-11-27 14:26:29+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
