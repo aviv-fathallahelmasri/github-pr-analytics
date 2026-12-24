@@ -1,9 +1,9 @@
 number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_merged,review_comments,merge_time_hours,has_data_contract_label
 1549,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch fExsblfKjDHznAcfskiIf,closed,2026-12-23 10:39:04+00:00,2026-12-23 10:41:12+00:00,2026-12-23 10:41:04+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1548,USERPRO-2878 feat(OPTN): add optin_preference_de_v1 contract,open,2026-12-23 09:29:23+00:00,2026-12-23 13:08:35+00:00,,,iwt-mmamula,[],False,7,,False
+1548,USERPRO-2878 feat(OPTN): add optin_preference_de_v1 contract,open,2026-12-23 09:29:23+00:00,2026-12-24 16:53:38+00:00,,,iwt-mmamula,[],False,15,,False
 1547,feat: [GSLM-1147] add structure_commercial_shop_window_length to CLMG full FR contract,open,2026-12-22 13:56:45+00:00,2026-12-23 12:46:29+00:00,,,aviv-maciejpalenica,[],False,2,,False
 1546,feat: FRAUD-3823 add strong signals cluster and ID verification status to ImplioWebhookRaw,open,2026-12-21 14:45:55+00:00,2026-12-23 14:05:05+00:00,,,aviv-patricknwakwoke,[],False,2,,False
-1545,feat: add v2 contract for the indices,open,2026-12-21 14:37:00+00:00,2026-12-23 14:51:28+00:00,,,mklimina,[],False,20,,False
+1545,feat: add v2 contract for the indices,open,2026-12-21 14:37:00+00:00,2026-12-24 13:50:57+00:00,,,mklimina,['data-contract'],False,20,,True
 1544,[AUTOMATED]: Contracts generated/updated from Avo schema,closed,2026-12-21 13:13:44+00:00,2026-12-21 13:33:25+00:00,2026-12-21 13:33:22+00:00,2026-12-21 13:33:22+00:00,aviv-dataops-github-app[bot],[],True,0,0.32722222222222225,False
 1543,feat: Switch to production phase,closed,2026-12-21 12:45:17+00:00,2026-12-21 14:54:00+00:00,2026-12-21 14:53:58+00:00,2026-12-21 14:53:58+00:00,jlgouwyapizr,[],True,0,2.144722222222222,False
 1542,feat: use leads-history-export-writer-role for CLSA leads_history con…,closed,2026-12-21 12:20:06+00:00,2026-12-21 14:38:55+00:00,2026-12-21 14:38:52+00:00,2026-12-21 14:38:52+00:00,aviv-ejonakodra,[],True,0,2.312777777777778,False
@@ -21,7 +21,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1530,IS-516: promote the relevance score contract to production,closed,2026-12-17 08:14:23+00:00,2026-12-17 09:49:45+00:00,2026-12-17 09:49:42+00:00,2026-12-17 09:49:42+00:00,abir-chakroun,[],True,0,1.5886111111111112,False
 1529,feat: Notify consumers after tag creation,closed,2026-12-16 19:14:58+00:00,2026-12-17 09:21:33+00:00,2026-12-17 09:21:33+00:00,,aviv-mahasaeed,[],False,0,,False
 1528,[DATAPLT-1067] feat: add docs for handling breaking changes,closed,2026-12-16 14:09:50+00:00,2026-12-17 09:04:12+00:00,2026-12-17 09:04:11+00:00,2026-12-17 09:04:10+00:00,aviv-jonyroy,[],True,0,18.905555555555555,False
-1527,"feat: [DTP-702] Add classified_draft_de_v1 contract (CAF drafts, DE and AT)",open,2026-12-16 08:37:47+00:00,2026-12-16 10:43:49+00:00,,,JamesLesslar,[],False,2,,False
+1527,"feat: [DTP-702] Add classified_draft_de_v1 contract (CAF drafts, DE and AT)",open,2026-12-16 08:37:47+00:00,2026-12-24 17:11:36+00:00,,,JamesLesslar,['data-contract'],False,11,,True
 1526,feat(PAYM): add the Rentcard CRIF line item contract and codeset values (PAY-2513),closed,2026-12-15 17:19:37+00:00,2026-12-23 14:32:51+00:00,2026-12-23 14:32:49+00:00,2026-12-23 14:32:49+00:00,aviv-ilijavidovic,['data-contract'],True,5,189.22,True
 1525,feat(ICVM): GSV-552 boostliste statistics data rework,open,2026-12-15 15:48:44+00:00,2026-12-23 09:33:55+00:00,,,aviv-mateuszkochelski,['data-contract'],False,44,,True
 1524,[PAY-2477] state that Apple/Google refunds have no refund record or refund date,open,2026-12-15 12:25:34+00:00,2026-12-17 09:47:45+00:00,,,aviv-idarnigatu,['data-contract'],False,8,,True
