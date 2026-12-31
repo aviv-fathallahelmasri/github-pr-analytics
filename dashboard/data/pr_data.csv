@@ -3,7 +3,7 @@ number,title,state,created_at,updated_at,closed_at,merged_at,author,labels,is_me
 1551,feat(ICVM): add Social Booster event and statistics contracts (PAY-2537),open,2026-12-28 12:51:01+00:00,2026-12-30 15:44:22+00:00,,,iwt-mobradovic,[],False,4,,False
 1550,[GSTREAMS-1288] Add seller lead (SLLD) data contracts,open,2026-12-28 12:09:49+00:00,2026-12-30 15:43:04+00:00,,,iwt-claudiosantos,[],False,5,,False
 1549,[AVO MIRROR - DO NOT MERGE]: Contracts from Avo branch fExsblfKjDHznAcfskiIf,closed,2026-12-23 10:39:04+00:00,2026-12-23 10:41:12+00:00,2026-12-23 10:41:04+00:00,,aviv-dataops-github-app[bot],[],False,0,,False
-1548,USERPRO-2878 feat(OPTN): add optin_preference_de_v1 contract,open,2026-12-23 09:29:23+00:00,2026-12-30 14:29:40+00:00,,,iwt-mmamula,[],False,20,,False
+1548,USERPRO-2878 feat(OPTN): add optin_preference_de_v1 contract,open,2026-12-23 09:29:23+00:00,2026-12-31 08:25:01+00:00,,,iwt-mmamula,[],False,21,,False
 1547,feat: [GSLM-1147] add structure_commercial_shop_window_length to CLMG full FR contract,open,2026-12-22 13:56:45+00:00,2026-12-30 13:51:48+00:00,,,aviv-maciejpalenica,[],False,2,,False
 1546,feat: FRAUD-3823 add strong signals cluster and ID verification status to ImplioWebhookRaw,closed,2026-12-21 14:45:55+00:00,2026-12-30 11:11:33+00:00,2026-12-30 11:11:31+00:00,2026-12-30 11:11:31+00:00,aviv-patricknwakwoke,[],True,3,212.42666666666668,False
 1545,feat: add v2 contract for the indices,closed,2026-12-21 14:37:00+00:00,2026-12-29 10:13:09+00:00,2026-12-29 10:13:06+00:00,2026-12-29 10:13:06+00:00,mklimina,['data-contract'],True,24,187.60166666666666,True
